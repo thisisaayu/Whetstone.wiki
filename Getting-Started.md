@@ -68,8 +68,8 @@ whetstone path/to/file.py --rounds 10
 
 Now that Whetstone is installed, you can explore its functionality in more detail:
 
-- [[CLI Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/cli.md)](https://github.com/thisisaayu/Whetstone/blob/main/docs/cli.md) — Commands and available options.
-- [[App Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/app.md)](https://github.com/thisisaayu/Whetstone/blob/main/docs/app.md) — How Whetstone's drills work and what is planned.
-- [[Installation Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/install.md)](https://github.com/thisisaayu/Whetstone/blob/main/docs/install.md) — Installation, updates, and removal.
+- [CLI Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/cli.md) — Commands and available options.
+- [App Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/app.md) — How Whetstone's drills work and what is planned.
+- [Installation Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/install.md) — Installation, updates, and removal.
 
-You can also visit the [[Whetstone repository](https://github.com/thisisaayu/Whetstone)](https://github.com/thisisaayu/Whetstone) to explore the source code.
+You can also visit the [Whetstone repository](https://github.com/thisisaayu/Whetstone)](https://github.com/thisisaayu/Whetstone) to explore the source code.
