@@ -72,4 +72,4 @@ Now that Whetstone is installed, you can explore its functionality in more detai
 - [App Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/app.md) — How Whetstone's drills work and what is planned.
 - [Installation Guide](https://github.com/thisisaayu/Whetstone/blob/main/docs/install.md) — Installation, updates, and removal.
 
-You can also visit the [Whetstone repository](https://github.com/thisisaayu/Whetstone)](https://github.com/thisisaayu/Whetstone) to explore the source code.
+You can also visit the [Whetstone repository](https://github.com/thisisaayu/Whetstone) to explore the source code.
