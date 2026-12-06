@@ -28,7 +28,7 @@ It isn't intended to write programs for you or replace the learning process. Its
 
 ## Getting Started
 
-To learn how to install Whetstone and start your first practice session, see the [[Getting Started](https://github.com/thisisaayu/Whetstone/wiki/Getting-Started)](Getting-Started) guide.
+To learn how to install Whetstone and start your first practice session, see the [[Getting Started](https://github.com/thisisaayu/Whetstone/wiki/Getting-Started)] guide.
 
 ## Project Status
 
